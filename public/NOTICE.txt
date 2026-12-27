@@ -1,0 +1,5 @@
+Label Check uses Tesseract.js and Tesseract.js Core under Apache-2.0.
+See ocr/tesseract.js-LICENSE.txt and ocr/tesseract.js-core-LICENSE.txt.
+Worker bundle notices are in ocr/worker.min.js.LICENSE.txt.
+English language data is the 4.0.0_best_int model from @tesseract.js-data/eng 1.0.0 (naptha/tessdata, MIT package, upstream Tesseract tessdata Apache-2.0).
+decimal.js is distributed under the MIT license in decimal-LICENSE.txt.
